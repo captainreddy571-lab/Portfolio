@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101538">
+<title>Pallavi Vennapusa | Aspiring Software Engineer</title>
+<style>
+:root{--white:#fbfaff;--muted:#d0d2ee;--cyan:#83efff;--pink:#e7a0ff;--glass:rgba(255,255,255,.105);--line:rgba(255,255,255,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#0b1230;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-2;background:radial-gradient(ellipse at 18% 24%,#00caff55,transparent 34%),radial-gradient(ellipse at 82% 30%,#b453ff55,transparent 34%),radial-gradient(ellipse at 52% 90%,#325cff66,transparent 36%),linear-gradient(135deg,#08132f,#17113e 55%,#101c46);animation:aurora 18s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.3;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:59px 59px}
+@keyframes aurora{to{transform:translate(2%,-2%) scale(1.08);filter:hue-rotate(25deg)}}
+a{color:inherit;text-decoration:none}.nav{position:sticky;top:12px;z-index:10;width:min(1180px,calc(100% - 30px));margin:12px auto 0;padding:13px 20px;display:flex;justify-content:space-between;align-items:center;gap:18px;border:1px solid var(--line);border-radius:24px;background:#10183e88;backdrop-filter:blur(20px);box-shadow:0 12px 40px #02061755}
+.brand{font:italic 1.5rem Georgia,serif}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem;color:#e5e6ff}.navlinks a:hover{color:var(--cyan)}
+.hero{width:min(1180px,calc(100% - 32px));min-height:calc(100vh - 80px);margin:auto;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:38px;padding:58px 0 42px}
+.glass{position:relative;border:1px solid #b8dcff66;border-radius:34px;background:linear-gradient(135deg,#ffffff2c,#ffffff0b);backdrop-filter:blur(23px);box-shadow:inset 0 1px 1px #ffffff55,0 25px 80px #0007;overflow:hidden}
+.profile{padding:clamp(25px,4vw,48px)}.profile:before{content:"";position:absolute;width:280px;height:280px;right:-120px;top:-140px;border-radius:50%;background:#6eeeff55;filter:blur(38px)}
+.kicker{position:relative;color:var(--cyan);font-size:.76rem;letter-spacing:3px;text-transform:uppercase}
+.name{position:relative;font:clamp(2.5rem,5vw,4.5rem)/1.03 Georgia,serif;letter-spacing:-1.5px;margin:18px 0 8px}.name span{background:linear-gradient(90deg,#fff,#9ceeff,#e8a5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{position:relative;margin:0 0 26px;color:#e4ddff;font-size:1.08rem}
+.contact{position:relative;display:grid;gap:12px;color:#e4e6ff;font-size:.94rem}.contact a:hover{color:var(--cyan)}.contact b{color:var(--cyan);display:inline-block;min-width:26px}
+.tag{position:relative;display:inline-flex;margin-top:25px;padding:11px 17px;border:1px solid #c9b4ff88;border-radius:999px;background:linear-gradient(100deg,#7c8cff55,#d78dff55,#64eaff55);box-shadow:0 0 24px #a17cff33;font-weight:650}.motto{position:relative;margin:26px 0 0;color:#ddbaff;font:italic 1.3rem Georgia,serif}
+.art{position:relative;min-height:470px;display:grid;place-items:center;overflow:hidden}.halo{position:absolute;width:350px;height:350px;border-radius:50%;border:1px solid #8eeaff88;box-shadow:0 0 32px #76eaff55,inset 0 0 30px #b38aff33;transform:rotate(-25deg) scaleY(.42);animation:spin 17s linear infinite}.halo.h2{width:430px;height:430px;border-color:#e49aff77;animation-duration:24s;animation-direction:reverse}.halo.h3{width:270px;height:270px;border-color:#fff8;animation-duration:12s}@keyframes spin{to{transform:rotate(335deg) scaleY(.42)}}
+.spiral-art{position:relative;width:min(330px,75vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;filter:drop-shadow(0 0 35px #7c8cff77)}
+.spiral-art:before,.spiral-art:after{content:"";position:absolute;inset:12%;border:3px solid transparent;border-radius:50%;background:conic-gradient(from 0deg,#75efff,#e7a0ff,#fff,#75efff) border-box;mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);mask-composite:exclude;animation:spin 8s linear infinite}
+.spiral-art:after{inset:27%;border-width:2px;animation-duration:5s;animation-direction:reverse}
+.core{width:105px;height:105px;border-radius:50%;display:grid;place-items:center;font:2.7rem Georgia,serif;color:#fff;background:radial-gradient(circle at 30% 25%,#ffffffbb,#8eeeff99 20%,#8075e9bb 58%,#d78bff99);border:1px solid #fff9;box-shadow:inset -12px -15px 25px #14165b88,inset 10px 8px 18px #ffffff66,0 0 45px #a67bff88}
+.art-caption{position:absolute;bottom:26px;text-align:center;color:#e4e0ff;font-size:.92rem}.art-caption strong{color:var(--cyan)}
+.spark{position:absolute;color:#b8f6ff;text-shadow:0 0 15px #7eeaff;font-size:1.5rem;animation:float 4s ease-in-out infinite}.s1{top:12%;left:12%}.s2{right:8%;top:22%;animation-delay:1s}.s3{bottom:20%;left:13%;animation-delay:2s}@keyframes float{50%{transform:translateY(-18px) rotate(18deg)}}
+.section{width:min(1100px,calc(100% - 32px));margin:26px auto 34px;padding:30px 34px}.section h2{font:2rem Georgia,serif;margin:0 0 18px}.section p{color:var(--muted);line-height:1.75;margin:8px 0}.section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.item{padding:18px;border:1px solid #c6dfff3d;border-radius:18px;background:#ffffff0b}.item h3{margin:0 0 7px;color:#fff;font-size:1.05rem}.meta{color:var(--cyan);font-size:.88rem;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{padding:8px 12px;border:1px solid #a9cfff66;border-radius:999px;background:#ffffff12;color:#e7e6ff;font-size:.9rem}.list{padding-left:19px;color:var(--muted);line-height:1.7}.footer{text-align:center;color:#bfc3e9;padding:24px 16px 36px;font-size:.9rem}
+.cursor{position:fixed;z-index:30;pointer-events:none;left:0;top:0;width:32px;height:32px;border:2px solid #9df5ff;border-radius:50%;box-shadow:0 0 16px #9df5ff99,inset 0 0 10px #d79cff77;transform:translate(-50%,-50%);opacity:0;transition:opacity .2s}
+.cursor:after{content:"";position:absolute;inset:7px;border:1px solid #e6a6ff;border-radius:50%;border-right-color:transparent;animation:spin 2s linear infinite}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:40px;gap:8px}.art{min-height:390px}.nav{align-items:flex-start}.navlinks{gap:12px;justify-content:flex-end;font-size:.82rem}.section-grid{grid-template-columns:1fr}}
+@media(max-width:500px){.nav{flex-direction:column}.navlinks{justify-content:flex-start}.profile{padding:27px 23px;border-radius:26px}.name{font-size:2.65rem}.section{padding:24px}.art{min-height:330px}.halo{width:270px;height:270px}.halo.h2{width:330px;height:330px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<nav class="nav"><a class="brand" href="#home">✧ <span>Pallavi</span></a><div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></nav>
+<main id="home">
+<section class="hero">
+<article class="glass profile">
+<div class="kicker">Hello, world! · Welcome to my portfolio</div>
+<h1 class="name">Pallavi<br><span>Vennapusa</span></h1>
+<p class="role">Aspiring Software Engineer · CSE Student</p>
+<div class="contact">
+<div><b>✉</b><a href="mailto:mispallavi51@gmail.com">mispallavi51@gmail.com</a></div>
+<div><b>☎</b><a href="tel:+917816087612">+91 7816087612</a> · <a href="tel:+918919291441">+91 8919291441</a></div>
+<div><b>⌖</b>Khammam, Telangana</div>
+<div><b>✧</b>Undergraduate · Expected graduation 2027</div>
+</div>
+<div class="tag">Computer Science & Engineering ✦</div>
+<p class="motto">Dream. Code. Build. ♡</p>
+</article>
+<aside class="art" aria-label="Animated holographic spiral decoration">
+<div class="halo"></div><div class="halo h2"></div>
+<span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+<div class="spiral-art"><div class="core">PV</div></div>
+<div class="art-caption">Curiosity in motion · <strong>Ideas into code</strong></div>
+</aside>
+</section>
+<section class="glass section" id="about"><h2>About Me</h2><p>Motivated 4th year Computer Science and Engineering student with hands-on experience in data analytics, web development, and basic Prompt Engineering. Skilled in Python, Django, SQL, Excel, Power BI, and Jupyter Notebook, with a passion for problem-solving, continuous learning, and building practical technology solutions.</p></section>
+<section class="glass section" id="education"><h2>Education</h2><div class="section-grid">
+<div class="item"><div class="meta">2023–2027</div><h3>B.Tech · Computer Science and Engineering</h3><p>Kodada Institute of Technology and Science</p><p>Expected graduate · Last semester CGPA: 8.65</p></div>
+<div class="item"><div class="meta">2021–2023</div><h3>Intermediate · MPC</h3><p>MJPTBCWRJC, Musalimadugu, Wyra, Khammam</p><p>State Board: 96.3%</p></div>
+<div class="item"><div class="meta">2020–2021</div><h3>SSC</h3><p>MJPTBCWREIS, Musalimadugu, Wyra, Khammam</p><p>State Board: 100%</p></div>
+</div></section>
+<section class="glass section" id="skills"><h2>Skills</h2><div class="section-grid">
+<div class="item"><h3>Programming Languages</h3><div class="chips"><span class="chip">C</span><span class="chip">Java</span><span class="chip">Python</span></div></div>
+<div class="item"><h3>Web Technology</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript (Basic)</span><span class="chip">Django</span></div></div>
+<div class="item"><h3>Database & Tools</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Jupyter Notebook</span><span class="chip">Data Visualization</span><span class="chip">Data Cleaning</span></div></div>
+<div class="item"><h3>Soft Skills</h3><div class="chips"><span class="chip">Problem Solving</span><span class="chip">Analytical Thinking</span><span class="chip">Attention to Detail</span><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Leadership</span><span class="chip">Time Management</span><span class="chip">Adaptability</span></div></div>
+</div></section>
+<section class="glass section" id="projects"><h2>Projects</h2><div class="section-grid">
+<div class="item"><h3>Personal Finance Manager</h3><div class="meta">Django · Python · HTML · CSS · SQLite · Bootstrap</div><ul class="list"><li>Developed a full-stack Personal Finance Manager web application.</li><li>Implemented secure user authentication, income and expense tracking, transaction categorization, and monthly financial summaries.</li></ul></div>
+<div class="item"><h3>Coaching Institute Website</h3><div class="meta">HTML · CSS · JavaScript · Wix · May 2025</div><ul class="list"><li>Developed a responsive, user-friendly website for a coaching institute.</li><li>Implemented interactive UI components, optimized page performance, and ensured cross-browser compatibility.</li></ul></div>
+<div class="item"><h3>B.Tech Percentage Calculator App</h3><div class="meta">HTML · CSS · JavaScript</div><ul class="list"><li>Built a web application to calculate semester percentages and CGPA.</li><li>Designed a user-friendly interface for quick and accurate academic performance calculations.</li></ul></div>
+</div></section>
+<section class="glass section" id="certificates"><h2>Certificates</h2><div class="section-grid">
+<div class="item"><h3>Python Essentials 1</h3><div class="meta">Cisco Networking Academy · via TASK</div><p>Foundational Python programming skills, including data types, loops, functions, and basic OOP concepts.</p></div>
+<div class="item"><h3>RBI 90 Quiz on Financial Literacy</h3><div class="meta">Reserve Bank of India</div><p>Successfully participated in the national-level financial awareness quiz organized by RBI.</p></div>
+</div></section>
+<section class="glass section" id="contact"><h2>Let's Connect</h2><p>Interested in opportunities, collaboration, or sharing ideas? Feel free to reach out.</p><div class="contact"><div><b>✉</b><a href="mailto:mispallavi51@gmail.com">mispallavi51@gmail.com</a></div><div><b>☎</b><a href="tel:+917816087612">+91 7816087612</a></div><div><b>⌖</b>Khammam, Telangana</div></div></section>
+</main>
+<footer class="footer">Made with curiosity, code & a little stardust · © 2026 Pallavi Vennapusa</footer>
+<script>
+const cursor=document.getElementById('cursor');
+window.addEventListener('pointermove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.style.opacity='1'},{passive:true});
+document.addEventListener('pointerleave',()=>cursor.style.opacity='0');
+</script>
+</body></html>
